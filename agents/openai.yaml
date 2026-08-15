@@ -1,0 +1,4 @@
+interface:
+  display_name: "GHA Workflow Auditor"
+  short_description: "Audit GitHub Actions security, reliability, and cost"
+  default_prompt: "Use $gha-workflow-auditor to audit these GitHub Actions workflows and produce a read-only Markdown findings report."
