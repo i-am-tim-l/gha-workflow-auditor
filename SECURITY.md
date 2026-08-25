@@ -6,7 +6,7 @@ Please do not publicly disclose a suspected vulnerability in this skill before m
 
 Report security issues privately through the repository owner’s GitHub security contact or a private GitHub Security Advisory once this repository is published. Include a clear description, affected file and revision, reproduction steps, impact, and any proposed mitigation. Do not include real credentials, private workflow content, or personal data; redact them and provide a safe minimal reproduction instead.
 
-If private reporting is not yet available, contact 'geniusaiappdeveloper' through a private GitHub channel and request a security contact. Issues and pull requests are appropriate for ordinary bugs and documentation fixes, not undisclosed vulnerabilities.
+If private reporting is not yet available, contact 'i-am-tim-l' through a private GitHub channel and request a security contact. Issues and pull requests are appropriate for ordinary bugs and documentation fixes, not undisclosed vulnerabilities.
 
 ## Scope
 

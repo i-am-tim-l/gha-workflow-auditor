@@ -15,7 +15,7 @@
 This is a skill repository, not a plugin-marketplace package. Install it under the Codex skills directory, preserving the repository directory name:
 
 ~~~
-git clone https://github.com/geniusaiappdeveloper/gha-workflow-auditor.git \
+git clone https://github.com/i-am-tim-l/gha-workflow-auditor.git \
   ~/.codex/skills/gha-workflow-auditor
 ~~~
 
@@ -71,8 +71,9 @@ git diff --check
 The GitHub Actions validation workflow repeats the structural checks on pushes and pull requests. The repository intentionally has no remote configured. After creating the GitHub repository, add its exact URL and push manually:
 
 ~~~
-git remote add origin https://github.com/geniusaiappdeveloper/gha-workflow-auditor.git
+git remote add origin https://github.com/i-am-tim-l/gha-workflow-auditor.git
 git push -u origin main
 ~~~
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [LICENSE](LICENSE) for project policies.
+# gha-workflow-auditor
